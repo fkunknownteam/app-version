@@ -1,20 +1,15 @@
 {
   "package_name": "com.uniquenewlineapp",
-  "latest_version_code": 68,
-  "latest_version_name": "1.67",
-  "min_supported_version_code": 68,
-  "force_update": true,
-  "update_title": "Update Available",
-  "update_message": "Dialog UI preview — tap Maybe later to close (one tap now).",
-  "update_url": "https://firoztech.xyz/uni/dl/FieldConnect_v68_1.67.apk",
+  "latest_version_code": 115,
+  "latest_version_name": "1.89",
+  "min_supported_version_code": 115,
+  "force_update": false,
+  "update_title": "Update Required",
+  "update_message": "A new version of FieldConnect is available. Please update the application to continue.",
+  "update_url": "https://firoztech.xyz/uni/dl/FieldConnect_v115_1.89.apk",
   "api_base": "https://firoztech.xyz/uni/hub/users",
   "fiber_base": "https://firoztech.xyz/uni",
-  "release_notes": [
-    "Cable ID & Cable Length now editable in Network & Provisioning",
-    "Empty cable box blocks submit - toast tells you what to fill",
-    "Cable Length auto-updates the Used line (100M -> 100M 2F Fiber)",
-    "Fixed: DS Lat/Long now shows when editing pending reports"
-  ],
-  "apk_size_bytes": 34507678,
-  "sig": "2b80e344a02ab1db5830a23ffe26897064a32d8e0f91342fe41ce061f51d80e3"
+  "release_notes": ["Mandatory update to build 1.89 (115)", "Home Lat/Long fixes and UI improvements"],
+  "apk_size_bytes": 33972738,
+  "sig": "6615024d87359d96b67493c002ddecf431bb5a3562bf60a1dec8c4fa561b8ed5"
 }
